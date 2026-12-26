@@ -50,6 +50,7 @@ def _request(url: str, data: dict | None = None):
 QUERY = """
 query($login: String!) {
   user(login: $login) {
+    login
     name
     followers { totalCount }
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
@@ -135,22 +136,6 @@ def compact(n: int) -> str:
     return f"{n / 1000:.1f}k" if n >= 1000 else str(n)
 
 
-def streaks(dates: list[dt.date], today: dt.date) -> tuple[int, int]:
-    days = sorted(set(dates))
-    longest = run = 0
-    prev = None
-    for d in days:
-        run = run + 1 if prev and (d - prev).days == 1 else 1
-        longest = max(longest, run)
-        prev = d
-    active, current = set(days), 0
-    cursor = today if today in active else today - dt.timedelta(days=1)
-    while cursor in active:
-        current += 1
-        cursor -= dt.timedelta(days=1)
-    return current, longest
-
-
 def month_keys(today: dt.date, n: int = 12) -> list[tuple[int, int]]:
     y, m, keys = today.year, today.month, []
     for _ in range(n):
@@ -178,43 +163,39 @@ def svg(width: int, height: int, theme: dict, body: str, extra_css: str = "") ->
 
 # ---------------------------------------------------------------- cards
 
-def stats_card(user: dict, commits: list[dt.date], theme: dict, today: dt.date) -> str:
-    repos = user["repositories"]["nodes"]
-    year_ago = today - dt.timedelta(days=365)
-    current, longest = streaks(commits, today)
+def stats_card(user: dict, commits: list[dt.date], theme: dict, today: dt.date, exclude: set[str]) -> str:
+    repos = [r for r in user["repositories"]["nodes"] if not r.get("isEmpty") and r["name"] != user["login"]]
+    languages = {e["node"]["name"] for r in repos for e in r["languages"]["edges"]} - exclude
     rows = [
-        ("Commits (all public repos)", len(commits)),
-        ("Commits in the last year", sum(1 for d in commits if d > year_ago)),
-        ("Contributions (last year)", user["contributionsCollection"]["contributionCalendar"]["totalContributions"]),
-        ("Public repositories", user["repositories"]["totalCount"]),
-        ("Stars earned", sum(r["stargazerCount"] for r in repos)),
-        ("Followers", user["followers"]["totalCount"]),
+        ("Commits across public repos", len(commits)),
+        ("Contributions in the last year", user["contributionsCollection"]["contributionCalendar"]["totalContributions"]),
+        ("Original projects", len(repos)),
+        ("Languages used", len(languages)),
     ]
     parts = ['<text x="25" y="36" class="title fade">GitHub at a glance</text>']
     for i, (label, value) in enumerate(rows):
-        y = 70 + i * 26
+        y = 74 + i * 28
         parts.append(
             f'<g class="fade" style="animation-delay:{0.15 + i * 0.12:.2f}s">'
             f'<circle cx="31" cy="{y - 5}" r="4" fill="{theme["accent2"] if i % 2 else theme["accent"]}"/>'
             f'<text x="45" y="{y}" font-size="14">{esc(label)}</text>'
-            f'<text x="285" y="{y}" font-size="14" font-weight="700" text-anchor="end">{compact(value)}</text></g>'
+            f'<text x="300" y="{y}" font-size="14" font-weight="700" text-anchor="end">{compact(value)}</text></g>'
         )
     # ring: months with commits out of the last 12
     keys = month_keys(today)
     active = len({(d.year, d.month) for d in commits} & set(keys))
-    cx, cy, r = 385, 112, 48
+    cx, cy, r = 395, 100, 44
     circ = 2 * 3.14159 * r
     parts.append(
         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{theme["track"]}" stroke-width="9"/>'
         f'<circle class="ring" cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{theme["accent"]}" stroke-width="9" '
         f'stroke-linecap="round" stroke-dasharray="{circ:.1f}" stroke-dashoffset="{circ:.1f}" '
         f'transform="rotate(-90 {cx} {cy})" style="--off:{circ * (1 - active / 12):.1f}"/>'
-        f'<text x="{cx}" y="{cy + 4}" font-size="28" font-weight="700" text-anchor="middle" class="fade" style="animation-delay:.8s">{active}<tspan font-size="15" class="muted">/12</tspan></text>'
-        f'<text x="{cx}" y="{cy + 22}" font-size="11" text-anchor="middle" class="muted">active months</text>'
-        f'<text x="{cx}" y="{cy + 78}" font-size="12" text-anchor="middle" class="muted fade" style="animation-delay:1s">Longest streak: {longest} day{"s" if longest != 1 else ""}</text>'
+        f'<text x="{cx}" y="{cy + 6}" font-size="26" font-weight="700" text-anchor="middle" class="fade" style="animation-delay:.8s">{active}<tspan font-size="14" class="muted">/12</tspan></text>'
+        f'<text x="{cx}" y="{cy + 68}" font-size="12" text-anchor="middle" class="muted fade" style="animation-delay:1s">active months this year</text>'
     )
     css = ".ring { animation: ring 1.4s ease-out .3s forwards; } @keyframes ring { to { stroke-dashoffset: var(--off); } }"
-    return svg(480, 230, theme, "\n".join(parts), css)
+    return svg(480, 190, theme, "\n".join(parts), css)
 
 
 def languages_card(user: dict, theme: dict, exclude: set[str]) -> str:
@@ -256,40 +237,6 @@ def languages_card(user: dict, theme: dict, exclude: set[str]) -> str:
     return svg(480, 190, theme, "\n".join(parts), css)
 
 
-def activity_card(commits: list[dt.date], theme: dict, today: dt.date) -> str:
-    keys = month_keys(today)
-    counts = {k: 0 for k in keys}
-    for d in commits:
-        if (d.year, d.month) in counts:
-            counts[(d.year, d.month)] += 1
-    totals = [counts[k] for k in keys]
-    peak = max(totals) or 1
-    w, h, left, top, chart_h = 980, 200, 30, 55, 105
-    step = (w - 2 * left) / max(len(totals), 1)
-    parts = [
-        f'<text x="{left}" y="36" class="title fade">Commits per month · last 12 months</text>',
-        f'<text x="{w - left}" y="36" font-size="12" text-anchor="end" class="muted fade">peak {peak} / month</text>',
-    ]
-    for g in range(4):
-        gy = top + chart_h * g / 3
-        parts.append(f'<line x1="{left}" x2="{w - left}" y1="{gy:.1f}" y2="{gy:.1f}" stroke="{theme["grid"]}"/>')
-    for i, total in enumerate(totals):
-        bh = max(chart_h * total / peak, 2)
-        bx = left + i * step + step * 0.18
-        color = theme["accent"] if i % 2 == 0 else theme["accent2"]
-        parts.append(
-            f'<rect class="bar" x="{bx:.1f}" y="{top + chart_h - bh:.1f}" width="{step * 0.64:.1f}" height="{bh:.1f}" '
-            f'rx="3" fill="{color}" style="animation-delay:{i * 0.06:.2f}s"><title>{total} commits</title></rect>'
-        )
-        label = dt.date(keys[i][0], keys[i][1], 1).strftime("%b %y")
-        parts.append(f'<text x="{bx + step * 0.32:.1f}" y="{top + chart_h + 20}" font-size="11" text-anchor="middle" class="muted">{label}</text>')
-        if total:
-            parts.append(f'<text x="{bx + step * 0.32:.1f}" y="{top + chart_h - bh - 6:.1f}" font-size="11" text-anchor="middle" class="fade" style="animation-delay:{0.6 + i * 0.06:.2f}s">{total}</text>')
-    css = (".bar { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); "
-           "animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; } @keyframes rise { to { transform: scaleY(1); } }")
-    return svg(w, h, theme, "\n".join(parts), css)
-
-
 def project_card(repo: dict, meta: dict, theme: dict) -> str:
     lang = repo.get("primaryLanguage") or {"name": "Mixed", "color": theme["muted"]}
     lines = wrap(meta.get("tagline") or repo.get("description") or "", 52, 3)
@@ -305,9 +252,9 @@ def project_card(repo: dict, meta: dict, theme: dict) -> str:
         f'<g class="fade" style="animation-delay:.5s">'
         f'<circle cx="28" cy="128" r="6" fill="{lang["color"] or theme["muted"]}"/>'
         f'<text x="40" y="132" font-size="12">{esc(lang["name"])}</text>'
-        f'<text x="160" y="132" font-size="12" class="muted">★ {repo["stargazerCount"]}</text>'
-        f'<text x="210" y="132" font-size="12" class="muted">⑂ {repo["forkCount"]}</text>'
-        f'<text x="380" y="132" font-size="12" text-anchor="end" class="muted">updated {updated}</text>'
+        + (f'<text x="170" y="132" font-size="12" class="muted">★ {repo["stargazerCount"]}</text>' if repo["stargazerCount"] else "")
+        + (f'<text x="220" y="132" font-size="12" class="muted">⑂ {repo["forkCount"]}</text>' if repo["forkCount"] else "")
+        + f'<text x="380" y="132" font-size="12" text-anchor="end" class="muted">updated {updated}</text>'
         f'<text x="380" y="32" font-size="12" text-anchor="end" fill="{theme["accent"]}" class="arrow">open ↗</text></g>'
     )
     css = (f".arrow {{ animation: nudge 2.4s ease-in-out 1s infinite; }} "
@@ -346,7 +293,7 @@ def describe(event: dict) -> str | None:
     return None
 
 
-def update_readme(path: Path, events: list, repos: list, login: str, limit: int = 6) -> bool:
+def update_readme(path: Path, events: list, repos: list, login: str, limit: int = 5) -> bool:
     lines, seen = [], set()
     for event in events:
         line = describe(event)
@@ -384,7 +331,7 @@ SNAKE = """<p align="center">
 
 
 def update_snake(path: Path, login: str, show: bool) -> bool:
-    """Show the snake only when GitHub's contribution graph has something for it to eat."""
+    """Show the snake only once the contribution graph is full enough to look good."""
     text = path.read_text(encoding="utf-8")
     inner = "\n" + SNAKE.format(login=login) + "\n" if show else "\n"
     block = "<!--SNAKE:start-->" + inner + "<!--SNAKE:end-->"
@@ -416,9 +363,8 @@ def main() -> None:
     commits = fetch_commit_dates(login, user["repositories"]["nodes"])
 
     for mode, theme in THEMES.items():
-        (out / f"stats-{mode}.svg").write_text(stats_card(user, commits, theme, today), encoding="utf-8")
+        (out / f"stats-{mode}.svg").write_text(stats_card(user, commits, theme, today, exclude), encoding="utf-8")
         (out / f"languages-{mode}.svg").write_text(languages_card(user, theme, exclude), encoding="utf-8")
-        (out / f"activity-{mode}.svg").write_text(activity_card(commits, theme, today), encoding="utf-8")
         for meta in config.get("featured", []):
             repo = repos.get(meta["repo"])
             if not repo:
@@ -430,7 +376,7 @@ def main() -> None:
     if args.readme:
         changed = update_readme(Path(args.readme), fetch_events(login), user["repositories"]["nodes"], login)
         print("README activity updated" if changed else "README activity unchanged")
-        has_graph = user["contributionsCollection"]["contributionCalendar"]["totalContributions"] > 0
+        has_graph = user["contributionsCollection"]["contributionCalendar"]["totalContributions"] >= config.get("snake_min_contributions", 150)
         if update_snake(Path(args.readme), login, has_graph):
             print(f"README snake {'shown' if has_graph else 'hidden'}")
 

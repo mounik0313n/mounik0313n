@@ -5,54 +5,40 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:312e81,100:06b6d4&text=MOUNIK%20PRASAD&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=AI%20%2B%20DATA%20ENGINEERING%20%7C%20APPLIED%20AI%20%7C%20DATA%20PLATFORMS&descAlignY=58&descSize=13&animation=fadeIn" width="100%" alt="Mounik Prasad profile banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,45:312e81,100:06b6d4&text=MOUNIK%20PRASAD&fontColor=ffffff&fontSize=40&fontAlignY=36&desc=AI%20%2B%20DATA%20ENGINEERING&descAlignY=58&descSize=14&animation=fadeIn" width="100%" alt="Mounik Prasad: AI and data engineering"/>
 </p>
-
-<h1 align="center">Hey, I'm Mounik 👋</h1>
 
 <p align="center">
   <a href="#-featured-projects">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=AI+%26+Data+Engineering+Graduate;Building+data-driven+and+AI-powered+systems;Local+LLMs+%7C+FastAPI+%7C+Flask+%7C+Power+BI;Exploring+Agentic+AI+%7C+LLM+Systems+%7C+Cloud;Turning+engineering+ideas+into+working+software" alt="Animated role and focus text"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=AI+%26+Data+Engineering+graduate;I+build+LLM+apps%2C+data+analyses+and+APIs;Python+%C2%B7+SQL+%C2%B7+FastAPI+%C2%B7+Flask+%C2%B7+Power+BI;Open+to+data%2C+AI+and+backend+roles" alt="AI and data engineering graduate who builds LLM apps, data analyses and APIs"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mounik0313n"><img src="https://komarev.com/ghpvc/?username=mounik0313n&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views"/></a>
-  <a href="https://github.com/mounik0313n?tab=followers"><img src="https://img.shields.io/github/followers/mounik0313n?style=for-the-badge&color=0891b2&label=FOLLOWERS" alt="GitHub followers"/></a>
-  <a href="https://github.com/mounik0313n?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20%26%20Data-7c3aed?style=for-the-badge" alt="Focus"/></a>
-  <a href="https://www.linkedin.com/in/javvaji-mounik-prasad/"><img src="https://img.shields.io/badge/Open%20to-Opportunities-16a34a?style=for-the-badge" alt="Open to opportunities"/></a>
+  I take ideas end to end: clean the data, design the service, wire in the model and ship something people can use.<br/>
+  My work so far covers <b>local-LLM chat apps</b>, <b>SQL and Power BI analytics</b> and <b>full-stack web platforms</b>.
 </p>
 
 <p align="center">
-  <a href="#-whoami"><b>whoami</b></a> ·
+  <a href="https://www.linkedin.com/in/javvaji-mounik-prasad/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mounik0313n@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/mounik0313n/mounik0313n/issues/new?title=Hello%20from%20a%20visitor%20%F0%9F%91%8B&body=Say%20hi%2C%20leave%20feedback%20or%20suggest%20a%20collaboration!"><img src="https://img.shields.io/badge/Say-Hi%20%F0%9F%91%8B-f59e0b?style=for-the-badge" alt="Say hi"/></a>
+</p>
+
+<p align="center">
   <a href="#-featured-projects"><b>projects</b></a> ·
-  <a href="#-live-github-dashboard"><b>dashboard</b></a> ·
-  <a href="#-engineering-toolkit"><b>toolkit</b></a> ·
-  <a href="#-recent-activity"><b>activity</b></a> ·
-  <a href="#-ask-me-anything"><b>ask me</b></a> ·
-  <a href="#-connect"><b>connect</b></a>
+  <a href="#-about-me"><b>about</b></a> ·
+  <a href="#-github-stats"><b>stats</b></a> ·
+  <a href="#-toolkit"><b>toolkit</b></a> ·
+  <a href="#-recently-active"><b>activity</b></a> ·
+  <a href="#-ask-me-anything"><b>ask me</b></a>
 </p>
 
 ---
 
-## 💻 whoami
-
-```python
-class Mounik:
-    role       = "AI & Data Engineering graduate"
-    builds     = ["data pipelines", "AI applications", "backend services"]
-    exploring  = ["agentic AI", "LLM systems", "cloud infrastructure", "production data platforms"]
-    principles = ["architecture first", "measure what matters", "reproducible builds", "honest trade-offs"]
-
-    def say_hi(self):
-        return "Let's build something useful together!"
-```
-
-I enjoy working across the full lifecycle: understanding a problem, designing the architecture, building the data and backend components, integrating AI capabilities, and making the system observable and maintainable.
-
 ## 🚀 Featured projects
 
-<sub>Click any card to open the repository.</sub>
+<sub>Click a card to open the repository.</sub>
 
 <p align="center">
   <a href="https://github.com/mounik0313n/Nova">
@@ -84,7 +70,7 @@ I enjoy working across the full lifecycle: understanding a problem, designing th
 </p>
 
 <details>
-  <summary><b>➕ Show more projects</b></summary>
+  <summary><b>➕ More projects</b></summary>
   <br/>
   <p align="center">
     <a href="https://github.com/mounik0313n/ai-chat-backend">
@@ -101,87 +87,74 @@ I enjoy working across the full lifecycle: understanding a problem, designing th
     </a>
   </p>
 
-  | Project | What it does | Stack |
-  |---|---|---|
-  | [Food Waste Detector](https://github.com/mounik0313n/Food-waste-) | Classifies plates as no, partial or full waste | TensorFlow · MobileNetV2 · OpenCV |
-  | [Port](https://github.com/mounik0313n/port) | React web app scaffolded with Lovable | TypeScript · React · Tailwind |
-  | [Internship work](https://github.com/mounik0313n/Project-1) | Internship project and Python exercises | HTML · Python · Jupyter |
+  - **[Food Waste Detector](https://github.com/mounik0313n/Food-waste-):** classifies a plate as no, partial or full waste with a MobileNetV2 transfer-learning model (TensorFlow, OpenCV).
 
 </details>
 
-## 📊 Live GitHub dashboard
+## 👤 About me
+
+- 🎓 **AI & Data Engineering graduate**, most at home where data, models and backend services meet.
+- 🛠️ **I build** analyses in SQL and Power BI, streaming LLM APIs in FastAPI and Flask, and web front ends that people actually use.
+- 🌱 **Learning next:** tool-using agents, LLM evaluation, and deploying with Docker and AWS.
+- 🤝 **Looking for** data engineering, AI/ML engineering or backend roles and collaborations.
+
+## 📊 GitHub stats
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/stats-dark.svg">
-    <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/stats-light.svg" width="49%" alt="GitHub stats and streak"/>
+    <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/stats-light.svg" width="49%" alt="GitHub stats"/>
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/languages-dark.svg">
     <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/languages-light.svg" width="49%" alt="Most used languages"/>
   </picture>
 </p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/activity-dark.svg">
-    <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/activity-light.svg" width="98%" alt="Weekly contributions over the last six months"/>
-  </picture>
-</p>
 
 <!--SNAKE:start-->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/github-contribution-grid-snake-dark.svg">
-    <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/github-contribution-grid-snake.svg" width="98%"/>
-  </picture>
-</p>
 <!--SNAKE:end-->
 
-<p align="center"><sub>Rebuilt automatically twice a day by GitHub Actions.</sub></p>
+<p align="center"><sub>Cards rebuild automatically twice a day with GitHub Actions.</sub></p>
 
-## ⚡ Engineering toolkit
+## ⚡ Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css&perline=6" alt="Languages"/><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,tailwind,threejs,electron&perline=6" alt="Frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,postgres,mysql,sqlite,docker,aws&perline=6" alt="AI, data and infrastructure"/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,vscode&perline=6" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,postgres&perline=6" alt="Python, JavaScript, TypeScript, HTML, CSS, PostgreSQL"/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,tailwind,threejs,electron&perline=6" alt="FastAPI, Flask, React, Tailwind, Three.js, Electron"/><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sqlite,git,github,githubactions,vscode&perline=6" alt="TensorFlow, SQLite, Git, GitHub, GitHub Actions, VS Code"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Engineering-SQL%20%7C%20ETL%20%7C%20Pipelines-0f766e?style=flat-square" alt="Data engineering"/>
-  <img src="https://img.shields.io/badge/Analytics-Pandas%20%7C%20Power%20BI-1d4ed8?style=flat-square" alt="Analytics"/>
-  <img src="https://img.shields.io/badge/LLMs-Ollama%20%7C%20Gemini%20%7C%20Streaming-6d28d9?style=flat-square" alt="LLMs"/>
-  <img src="https://img.shields.io/badge/Infrastructure-Docker%20%7C%20AWS-7c2d12?style=flat-square" alt="Infrastructure"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+</p>
+
+<p align="center">
+  <sub><b>Learning next:</b></sub>
+  <img src="https://img.shields.io/badge/Docker-learning-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker, learning"/>
+  <img src="https://img.shields.io/badge/AWS-learning-FF9900?style=flat-square" alt="AWS, learning"/>
+  <img src="https://img.shields.io/badge/Agents%20%26%20RAG-learning-6d28d9?style=flat-square" alt="Agents and RAG, learning"/>
 </p>
 
 <details>
-  <summary><b>🔍 Skill map: where I've built vs. where I'm exploring</b></summary>
+  <summary><b>🔍 Where I've used each skill</b></summary>
   <br/>
 
-  | Area | Hands-on | Exploring |
-  |---|---|---|
-  | Data systems | SQL, relational modelling, Pandas cleaning, cohort analysis | Orchestration, data quality, ELT at scale |
-  | AI engineering | Local LLMs via Ollama, Gemini and AssemblyAI APIs, transfer learning (MobileNetV2) | RAG, tool-using agents, evaluation |
-  | Backend | Flask, FastAPI, streaming responses, auth with hashed passwords, SQLite | PostgreSQL in production, caching |
-  | Frontend | HTML/CSS/JS, React + TypeScript, Three.js 3D scenes | Design systems |
-  | Infrastructure | Git, GitHub Actions, Electron and Capacitor packaging | Docker, AWS deployment, observability |
-  | Analytics | Exploratory analysis, KPI design, Power BI dashboards | Experiment design |
+  | Area | Where it shows up |
+  |---|---|
+  | SQL and analytics | PostgreSQL cohort and revenue queries, Pandas cleaning, Power BI KPI dashboard ([shopping analysis](https://github.com/mounik0313n/customer-shopping-behavior-analysis)) |
+  | LLM apps | Local models through Ollama with streaming and SQLite history ([Nova](https://github.com/mounik0313n/Nova)); Gemini and AssemblyAI ([transcription app](https://github.com/mounik0313n/Projects)) |
+  | Backend | Flask with role-based auth and hashed passwords ([Crav](https://github.com/mounik0313n/crav)); async streaming in FastAPI ([AI chat backend](https://github.com/mounik0313n/ai-chat-backend)) |
+  | Front end and 3D | Three.js scenes and quizzes ([AR STEM Explorer](https://github.com/mounik0313n/arvr)); Electron and Capacitor wrappers ([Nova](https://github.com/mounik0313n/Nova)) |
+  | Machine learning | MobileNetV2 transfer learning with TensorFlow and OpenCV ([Food Waste Detector](https://github.com/mounik0313n/Food-waste-)) |
 
 </details>
 
-## 🧭 What I'm building toward
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-Data%20Platforms-0f766e?style=for-the-badge" alt="Data platforms"/>
-  <img src="https://img.shields.io/badge/02-AI%20Applications-1d4ed8?style=for-the-badge" alt="AI applications"/>
-  <img src="https://img.shields.io/badge/03-Agentic%20Workflows-6d28d9?style=for-the-badge" alt="Agentic workflows"/>
-  <img src="https://img.shields.io/badge/04-Cloud%20Engineering-b45309?style=for-the-badge" alt="Cloud engineering"/>
-</p>
-
-I'm especially interested in systems where these meet: reliable data pipelines feeding useful AI applications, agents that use tools safely, and infrastructure that can be monitored and improved.
-
-## 🕒 Recent activity
+## 🕒 Recently active
 
 <!--RECENT_ACTIVITY:start-->
 1. 🛠️ Updated [Nova](https://github.com/mounik0313n/Nova) <sub>· 2026-08-12</sub>
@@ -189,27 +162,20 @@ I'm especially interested in systems where these meet: reliable data pipelines f
 3. 🛠️ Updated [customer-shopping-behavior-analysis](https://github.com/mounik0313n/customer-shopping-behavior-analysis) <sub>· 2026-05-29</sub>
 4. 🛠️ Updated [ai-chat-backend](https://github.com/mounik0313n/ai-chat-backend) <sub>· 2026-02-10</sub>
 5. 🛠️ Updated [crav](https://github.com/mounik0313n/crav) <sub>· 2026-01-21</sub>
-6. 🛠️ Updated [cravt](https://github.com/mounik0313n/cravt) <sub>· 2025-12-15</sub>
 <!--RECENT_ACTIVITY:end-->
 
 ## 💬 Ask me anything
 
 <details>
-  <summary><b>What kind of roles am I looking for?</b></summary>
+  <summary><b>Which project should I look at first?</b></summary>
   <br/>
-  Data engineering, AI/ML engineering and backend roles, where data, models and services meet.
+  <a href="https://github.com/mounik0313n/Nova">Nova</a> shows the most range: a streaming Flask API, a local LLM, a 3D web UI and desktop and mobile packaging in one repo. For data work, start with the <a href="https://github.com/mounik0313n/customer-shopping-behavior-analysis">shopping behavior analysis</a>.
 </details>
 
 <details>
-  <summary><b>Which project should you look at first?</b></summary>
+  <summary><b>What kind of work am I looking for?</b></summary>
   <br/>
-  <a href="https://github.com/mounik0313n/Nova">Nova</a> shows the most range: a streaming Flask API, a local LLM, a 3D web UI and desktop/mobile packaging in one repo. For data work, see the <a href="https://github.com/mounik0313n/customer-shopping-behavior-analysis">shopping behavior analysis</a>.
-</details>
-
-<details>
-  <summary><b>What am I learning right now?</b></summary>
-  <br/>
-  Tool-using agents and LLM evaluation, plus deploying data and AI services to the cloud with proper monitoring.
+  Data engineering, AI/ML engineering and backend roles, ideally where data pipelines feed real AI features.
 </details>
 
 <details>
@@ -218,19 +184,6 @@ I'm especially interested in systems where these meet: reliable data pipelines f
   <a href="https://github.com/mounik0313n/mounik0313n/issues/new?title=Question%20for%20Mounik&body=Hi%20Mounik!%20">Open an issue on this repo</a> and I'll answer it.
 </details>
 
-## 🤝 Connect
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/javvaji-mounik-prasad/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mounik0313n@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/mounik0313n"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://github.com/mounik0313n/mounik0313n/issues/new?title=Hello%20from%20a%20visitor%20%F0%9F%91%8B&body=Say%20hi%2C%20leave%20feedback%20or%20suggest%20a%20collaboration!"><img src="https://img.shields.io/badge/Say-Hi%20%F0%9F%91%8B-f59e0b?style=for-the-badge" alt="Say hi"/></a>
-</p>
-
-<p align="center">
-  <strong>Build with purpose. Measure what matters. Keep learning.</strong>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06b6d4,55:312e81,100:0f172a" width="100%" alt="Footer banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:06b6d4,55:312e81,100:0f172a" width="100%" alt=""/>
 </p>

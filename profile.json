@@ -32,5 +32,12 @@
       "tagline": "Streamlit app that transcribes audio with AssemblyAI and summarizes text and PDFs with Gemini"
     }
   ],
-  "exclude_languages": ["Batchfile", "Shell", "PowerShell", "Mako"]
+  "exclude_languages": [
+    "Jupyter Notebook",
+    "Batchfile",
+    "Shell",
+    "PowerShell",
+    "Mako"
+  ],
+  "snake_min_contributions": 150
 }
