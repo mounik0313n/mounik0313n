@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  I take ideas end to end: clean the data, design the service, wire in the model and ship something people can use.<br/>
-  My work so far covers <b>local-LLM chat apps</b>, <b>SQL and Power BI analytics</b> and <b>full-stack web platforms</b>.
+  Forward-deployed AI & data engineer: I scope with real users, prototype fast with LLMs and data, and ship on-site.<br/>
+  <b>Indian Army research intern</b> (11 Corps Certificate of Appreciation) · <b>World Robotics Championship medallist</b> · published in <b>Springer Nature</b> & <b>CRC Press</b>.
 </p>
 
 <p align="center">
@@ -26,6 +26,8 @@
 </p>
 
 <p align="center">
+  <a href="https://mounikprasadjavvaji.vercel.app"><b>portfolio ↗</b></a> ·
+  <a href="#-experience"><b>experience</b></a> ·
   <a href="#-featured-projects"><b>projects</b></a> ·
   <a href="#-about-me"><b>about</b></a> ·
   <a href="#-github-stats"><b>stats</b></a> ·
@@ -35,6 +37,18 @@
 </p>
 
 ---
+
+## 💼 Experience
+
+| Role | Where | When |
+|---|---|---|
+| Python Full-Stack Development Intern · cloud & AI optimisation platform | ZIVANEX Pvt. Ltd. | Jul – Nov 2026 |
+| R&D Intern · VTOL integration, telemetry & Power BI dashboards | Reddix Tech Enterprises | Nov 2025 – Jul 2026 |
+| Research Intern · Certificate of Appreciation, 11 Corps Zone | Indian Army, Jalandhar | Apr – Jul 2025 |
+| Data Science Intern · team lead for US Pathway & MED24 | Futurense Technologies | Jun – Aug 2024 |
+
+**Publications:** *Accelerating Decision Making with AI and ML* (CRC Press, Scopus-indexed) · *Blockchain Technology: Ethics and Environmental Impact* (Springer Nature, Studies in Big Data Vol. 180) · *Contextual Market Basket Analysis* (AAIIC 2025).
+**Podiums:** 🥇 Robo Race · 🥈 Robo Hockey · 🥉 Drone Soccer at TECHNOXIAN'25 World Robotics Championship · 🥈 RoboSoccer, ESYA'25 (IIIT Delhi).
 
 ## 🚀 Featured projects
 
@@ -93,10 +107,11 @@
 
 ## 👤 About me
 
-- 🎓 **AI & Data Engineering graduate**, most at home where data, models and backend services meet.
+- 🎓 **AI & Data Engineering graduate** (LPU, 2022–2026), most at home where data, models and real deployments meet.
+- 🛰️ **Field work:** VTOL flight-data dashboards and IoT telemetry for a defence programme, delivered on-site.
 - 🛠️ **I build** analyses in SQL and Power BI, streaming LLM APIs in FastAPI and Flask, and web front ends that people actually use.
 - 🌱 **Learning next:** tool-using agents, LLM evaluation, and deploying with Docker and AWS.
-- 🤝 **Looking for** data engineering, AI/ML engineering or backend roles and collaborations.
+- 🤝 **Looking for** forward-deployed engineering, AI/ML and data engineering roles.
 
 ## 📊 GitHub stats
 
@@ -175,7 +190,7 @@
 <details>
   <summary><b>What kind of work am I looking for?</b></summary>
   <br/>
-  Data engineering, AI/ML engineering and backend roles, ideally where data pipelines feed real AI features.
+  Forward-deployed engineering, AI/ML and data engineering roles: work where I sit with users, ship LLM and data systems, and own the deployment.
 </details>
 
 <details>
