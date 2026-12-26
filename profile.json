@@ -1,0 +1,36 @@
+{
+  "login": "mounik0313n",
+  "featured": [
+    {
+      "repo": "Nova",
+      "title": "Nova",
+      "tagline": "Local-LLM chatbot: Flask streaming API, SQLite history, Three.js UI, Ollama, Electron and Android clients"
+    },
+    {
+      "repo": "customer-shopping-behavior-analysis",
+      "title": "Shopping Behavior Analysis",
+      "tagline": "End-to-end e-commerce analytics: Pandas cleaning, SQL cohort segmentation, Power BI KPI dashboard"
+    },
+    {
+      "repo": "crav",
+      "title": "Crav",
+      "tagline": "Full-stack food-ordering platform with admin, restaurant and customer portals, secure auth and checkout"
+    },
+    {
+      "repo": "arvr",
+      "title": "AR STEM Explorer",
+      "tagline": "Immersive 3D learning for kids: solar system, human body, animals, monuments and geometry"
+    },
+    {
+      "repo": "ai-chat-backend",
+      "title": "AI Chat Backend",
+      "tagline": "FastAPI service with async streaming responses and per-conversation history for an AI chat UI"
+    },
+    {
+      "repo": "Projects",
+      "title": "Audio Transcribe & Summarize",
+      "tagline": "Streamlit app that transcribes audio with AssemblyAI and summarizes text and PDFs with Gemini"
+    }
+  ],
+  "exclude_languages": ["Batchfile", "Shell", "PowerShell", "Mako"]
+}
