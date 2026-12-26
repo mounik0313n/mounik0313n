@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:312e81,100:06b6d4&text=MOUNIK%20PRASAD&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=AI%20%26%20DATA%20ENGINEERING%20%7C%20APPLIED%20AI%20%7C%20DATA%20PLATFORMS&descAlignY=58&descSize=13&animation=fadeIn" width="100%" alt="Mounik Prasad profile banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:312e81,100:06b6d4&text=MOUNIK%20PRASAD&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=AI%20%2B%20DATA%20ENGINEERING%20%7C%20APPLIED%20AI%20%7C%20DATA%20PLATFORMS&descAlignY=58&descSize=13&animation=fadeIn" width="100%" alt="Mounik Prasad profile banner"/>
 </p>
 
 <h1 align="center">Hey, I'm Mounik 👋</h1>
