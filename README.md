@@ -186,11 +186,7 @@
 ## 🕒 Recently active
 
 <!--RECENT_ACTIVITY:start-->
-1. 🛠️ Updated [Nova](https://github.com/mounik0313n/Nova) <sub>· 2026-08-12</sub>
-2. 🛠️ Updated [arvr](https://github.com/mounik0313n/arvr) <sub>· 2026-06-15</sub>
-3. 🛠️ Updated [customer-shopping-behavior-analysis](https://github.com/mounik0313n/customer-shopping-behavior-analysis) <sub>· 2026-05-29</sub>
-4. 🛠️ Updated [ai-chat-backend](https://github.com/mounik0313n/ai-chat-backend) <sub>· 2026-02-10</sub>
-5. 🛠️ Updated [crav](https://github.com/mounik0313n/crav) <sub>· 2026-01-21</sub>
+1. ⬆️ Pushed 1 commit to [mounik0313n/mounik0313n](https://github.com/mounik0313n/mounik0313n) <sub>· 2026-12-26</sub>
 <!--RECENT_ACTIVITY:end-->
 
 ## 💬 Ask me anything
