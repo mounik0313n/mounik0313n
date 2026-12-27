@@ -52,33 +52,33 @@
 
 ## 🚀 Featured projects
 
-<sub>Click a card to open the repository.</sub>
+<sub>Click a card to open the repository. The first three are end-to-end builds with tests, evals and CI.</sub>
 
 <p align="center">
-  <a href="https://github.com/mounik0313n/Nova">
+  <a href="https://github.com/mounik0313n/grounded-docs-qa">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-Nova-dark.svg">
-      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-Nova-light.svg" width="400" alt="Nova: local LLM chatbot"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-grounded-docs-qa-dark.svg">
+      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-grounded-docs-qa-light.svg" width="400" alt="Grounded Docs Q&A: cited document answers"/>
     </picture>
   </a>
-  <a href="https://github.com/mounik0313n/customer-shopping-behavior-analysis">
+  <a href="https://github.com/mounik0313n/sql-insights-agent">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-customer-shopping-behavior-analysis-dark.svg">
-      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-customer-shopping-behavior-analysis-light.svg" width="400" alt="Customer shopping behavior analysis"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-sql-insights-agent-dark.svg">
+      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-sql-insights-agent-light.svg" width="400" alt="SQL Insights Agent: text-to-SQL agent"/>
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/mounik0313n/crav">
+  <a href="https://github.com/mounik0313n/flight-telemetry-monitor">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-crav-dark.svg">
-      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-crav-light.svg" width="400" alt="Crav: food-ordering platform"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-flight-telemetry-monitor-dark.svg">
+      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-flight-telemetry-monitor-light.svg" width="400" alt="Flight Telemetry Monitor: UAV anomaly detection"/>
     </picture>
   </a>
-  <a href="https://github.com/mounik0313n/arvr">
+  <a href="https://github.com/mounik0313n/Nova">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-arvr-dark.svg">
-      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-arvr-light.svg" width="400" alt="AR STEM Explorer"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-Nova-dark.svg">
+      <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-Nova-light.svg" width="400" alt="Nova: local LLM chat"/>
     </picture>
   </a>
 </p>
@@ -87,10 +87,24 @@
   <summary><b>➕ More projects</b></summary>
   <br/>
   <p align="center">
-    <a href="https://github.com/mounik0313n/ai-chat-backend">
+    <a href="https://github.com/mounik0313n/cravt">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-ai-chat-backend-dark.svg">
-        <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-ai-chat-backend-light.svg" width="400" alt="AI chat backend"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-cravt-dark.svg">
+        <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-cravt-light.svg" width="400" alt="Crav: food-ordering platform"/>
+      </picture>
+    </a>
+    <a href="https://github.com/mounik0313n/arvr">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-arvr-dark.svg">
+        <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-arvr-light.svg" width="400" alt="AR STEM Explorer"/>
+      </picture>
+    </a>
+  </p>
+  <p align="center">
+    <a href="https://github.com/mounik0313n/customer-shopping-behavior-analysis">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-customer-shopping-behavior-analysis-dark.svg">
+        <img src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/project-customer-shopping-behavior-analysis-light.svg" width="400" alt="Customer shopping behavior analysis"/>
       </picture>
     </a>
     <a href="https://github.com/mounik0313n/Projects">
@@ -100,8 +114,6 @@
       </picture>
     </a>
   </p>
-
-  - **[Food Waste Detector](https://github.com/mounik0313n/Food-waste-):** classifies a plate as no, partial or full waste with a MobileNetV2 transfer-learning model (TensorFlow, OpenCV).
 
 </details>
 
@@ -161,11 +173,13 @@
 
   | Area | Where it shows up |
   |---|---|
-  | SQL and analytics | PostgreSQL cohort and revenue queries, Pandas cleaning, Power BI KPI dashboard ([shopping analysis](https://github.com/mounik0313n/customer-shopping-behavior-analysis)) |
-  | LLM apps | Local models through Ollama with streaming and SQLite history ([Nova](https://github.com/mounik0313n/Nova)); Gemini and AssemblyAI ([transcription app](https://github.com/mounik0313n/Projects)) |
-  | Backend | Flask with role-based auth and hashed passwords ([Crav](https://github.com/mounik0313n/crav)); async streaming in FastAPI ([AI chat backend](https://github.com/mounik0313n/ai-chat-backend)) |
-  | Front end and 3D | Three.js scenes and quizzes ([AR STEM Explorer](https://github.com/mounik0313n/arvr)); Electron and Capacitor wrappers ([Nova](https://github.com/mounik0313n/Nova)) |
-  | Machine learning | MobileNetV2 transfer learning with TensorFlow and OpenCV ([Food Waste Detector](https://github.com/mounik0313n/Food-waste-)) |
+  | RAG and evals | Hybrid BM25 + TF-IDF retrieval, cited answers, refusal guardrails and an eval set gated in CI ([grounded-docs-qa](https://github.com/mounik0313n/grounded-docs-qa)) |
+  | Agents and tool use | Claude tool-use loop that writes read-only SQL, retries on errors and logs a trace per step ([sql-insights-agent](https://github.com/mounik0313n/sql-insights-agent)); read-only MCP server over flight data ([flight-telemetry-monitor](https://github.com/mounik0313n/flight-telemetry-monitor)) |
+  | Data pipelines and anomaly detection | DuckDB ingestion, schema validation, rules + rolling z-score + IsolationForest, scored by per-fault F1 on simulated flights ([flight-telemetry-monitor](https://github.com/mounik0313n/flight-telemetry-monitor)) |
+  | SQL and analytics | PostgreSQL segmentation queries and a Power BI KPI dashboard ([shopping analysis](https://github.com/mounik0313n/customer-shopping-behavior-analysis)); DuckDB analytics with SQL guardrails ([sql-insights-agent](https://github.com/mounik0313n/sql-insights-agent)) |
+  | LLM apps | Ollama streaming with SQLite history ([Nova](https://github.com/mounik0313n/Nova)); AssemblyAI + Gemini summaries ([transcription app](https://github.com/mounik0313n/Projects)) |
+  | Backend | FastAPI services ([grounded-docs-qa](https://github.com/mounik0313n/grounded-docs-qa)); Flask + Vue ordering platform with Razorpay signature verification ([Crav](https://github.com/mounik0313n/cravt)) |
+  | Front end and 3D | Three.js / WebXR scenes and quizzes ([AR STEM Explorer](https://github.com/mounik0313n/arvr)) |
 
 </details>
 

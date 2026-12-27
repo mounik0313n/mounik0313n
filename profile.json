@@ -2,34 +2,44 @@
   "login": "mounik0313n",
   "featured": [
     {
+      "repo": "grounded-docs-qa",
+      "title": "Grounded Docs Q&A",
+      "tagline": "Document Q&A where every answer cites its source: hybrid retrieval, Claude/Bedrock or offline, guardrails, evals, CI"
+    },
+    {
+      "repo": "sql-insights-agent",
+      "title": "SQL Insights Agent",
+      "tagline": "Ask business questions in English: a Claude tool-use agent writes read-only SQL over DuckDB, with guardrails, traces, evals"
+    },
+    {
+      "repo": "flight-telemetry-monitor",
+      "title": "Flight Telemetry Monitor",
+      "tagline": "UAV telemetry pipeline on simulated flights: anomaly detection scored by F1, Streamlit dashboard, MCP server"
+    },
+    {
       "repo": "Nova",
       "title": "Nova",
-      "tagline": "Local-LLM chatbot: Flask streaming API, SQLite history, Three.js UI, Ollama, Electron and Android clients"
+      "tagline": "Local-first LLM chat: Flask streams replies from Ollama, optional Gemini, SQLite history"
     },
     {
-      "repo": "customer-shopping-behavior-analysis",
-      "title": "Shopping Behavior Analysis",
-      "tagline": "End-to-end e-commerce analytics: Pandas cleaning, SQL cohort segmentation, Power BI KPI dashboard"
-    },
-    {
-      "repo": "crav",
+      "repo": "cravt",
       "title": "Crav",
-      "tagline": "Full-stack food-ordering platform with admin, restaurant and customer portals, secure auth and checkout"
+      "tagline": "Food-ordering platform (Flask, Vue, Firebase Auth, Razorpay): dine-in, takeaway and delivery with OTP pickup"
     },
     {
       "repo": "arvr",
       "title": "AR STEM Explorer",
-      "tagline": "Immersive 3D learning for kids: solar system, human body, animals, monuments and geometry"
+      "tagline": "Browser-based 3D/WebXR learning app in Three.js: solar system, anatomy, monuments, quizzes"
     },
     {
-      "repo": "ai-chat-backend",
-      "title": "AI Chat Backend",
-      "tagline": "FastAPI service with async streaming responses and per-conversation history for an AI chat UI"
+      "repo": "customer-shopping-behavior-analysis",
+      "title": "Shopping Behavior Analysis",
+      "tagline": "Python + SQL + Power BI analysis of 3.9k retail purchases: cleaning, Postgres segmentation, KPI dashboard"
     },
     {
       "repo": "Projects",
       "title": "Audio Transcribe & Summarize",
-      "tagline": "Streamlit app that transcribes audio with AssemblyAI and summarizes text and PDFs with Gemini"
+      "tagline": "Streamlit app that transcribes audio with AssemblyAI and summarizes it with Google Gemini"
     }
   ],
   "exclude_languages": [
