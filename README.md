@@ -139,6 +139,12 @@
 </p>
 
 <!--SNAKE:start-->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/mounik0313n/mounik0313n/output/github-contribution-grid-snake.svg" width="98%"/>
+  </picture>
+</p>
 <!--SNAKE:end-->
 
 <p align="center"><sub>Cards rebuild automatically twice a day with GitHub Actions.</sub></p>
@@ -186,11 +192,11 @@
 ## 🕒 Recently active
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed 1 commit to [mounik0313n/port](https://github.com/mounik0313n/port) <sub>· 2026-12-26</sub>
-2. ⬆️ Pushed 1 commit to [mounik0313n/cravt](https://github.com/mounik0313n/cravt) <sub>· 2026-12-27</sub>
-3. 🌱 Created branch `revamp/next-portfolio` in [mounik0313n/port](https://github.com/mounik0313n/port) <sub>· 2026-12-26</sub>
-4. ⬆️ Pushed 1 commit to [mounik0313n/mounik0313n](https://github.com/mounik0313n/mounik0313n) <sub>· 2026-12-26</sub>
-5. 🌱 Created branch `main` in [mounik0313n/flight-telemetry-monitor](https://github.com/mounik0313n/flight-telemetry-monitor) <sub>· 2026-12-27</sub>
+1. 📢 Made [mounik0313n/alumnx-fde-agent](https://github.com/mounik0313n/alumnx-fde-agent) public <sub>· 2026-12-29</sub>
+2. 🚀 Released `v0.9.0` in [mounik0313n/lifeos](https://github.com/mounik0313n/lifeos) <sub>· 2026-12-29</sub>
+3. ⬆️ Pushed 1 commit to [mounik0313n/port](https://github.com/mounik0313n/port) <sub>· 2026-12-26</sub>
+4. ⬆️ Pushed 1 commit to [mounik0313n/cravt](https://github.com/mounik0313n/cravt) <sub>· 2026-12-27</sub>
+5. 🌱 Created branch `revamp/next-portfolio` in [mounik0313n/port](https://github.com/mounik0313n/port) <sub>· 2026-12-26</sub>
 <!--RECENT_ACTIVITY:end-->
 
 ## 💬 Ask me anything
