@@ -27,6 +27,7 @@
 
 <p align="center">
   <a href="https://mounikprasadjavvaji.vercel.app"><b>portfolio ↗</b></a> ·
+  <a href="https://mounikprasadjavvaji.vercel.app/student-kit"><b>free student kit ↗</b></a> ·
   <a href="#-experience"><b>experience</b></a> ·
   <a href="#-featured-projects"><b>projects</b></a> ·
   <a href="#-about-me"><b>about</b></a> ·
