@@ -193,11 +193,11 @@
 ## 🕒 Recently active
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed 1 commit to [mounik0313n/alumnx-fde-agent](https://github.com/mounik0313n/alumnx-fde-agent) <sub>· 2026-12-29</sub>
-2. 🌱 Created branch `main` in [mounik0313n/lifeos](https://github.com/mounik0313n/lifeos) <sub>· 2026-12-29</sub>
-3. ⬆️ Pushed 1 commit to [mounik0313n/port](https://github.com/mounik0313n/port) <sub>· 2026-12-29</sub>
-4. 📢 Made [mounik0313n/alumnx-fde-agent](https://github.com/mounik0313n/alumnx-fde-agent) public <sub>· 2026-12-29</sub>
-5. 🚀 Released `v0.9.0` in [mounik0313n/lifeos](https://github.com/mounik0313n/lifeos) <sub>· 2026-12-29</sub>
+1. ⬆️ Pushed 1 commit to [mounik0313n/alumnx-fde-agent](https://github.com/mounik0313n/alumnx-fde-agent) <sub>· 2026-12-30</sub>
+2. 🌱 Created branch `docs/readme-architecture` in [mounik0313n/lifeos](https://github.com/mounik0313n/lifeos) <sub>· 2026-12-29</sub>
+3. ⬆️ Pushed 1 commit to [mounik0313n/port](https://github.com/mounik0313n/port) <sub>· 2026-12-30</sub>
+4. ⬆️ Pushed 1 commit to [mounik0313n/lifeos](https://github.com/mounik0313n/lifeos) <sub>· 2026-12-29</sub>
+5. 🌱 Created branch `main` in [mounik0313n/lifeos](https://github.com/mounik0313n/lifeos) <sub>· 2026-12-29</sub>
 <!--RECENT_ACTIVITY:end-->
 
 ## 💬 Ask me anything
