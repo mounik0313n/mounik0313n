@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" role="img">
+<style>
+  text { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; fill: #e6edf3; }
+  .muted { fill: #8b949e; }
+  .title { font-size: 17px; font-weight: 600; fill: #38bdf8; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow .8s ease-out forwards; } @keyframes grow { to { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect x="0.5" y="0.5" width="479" height="189" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="36" class="title fade">Most used languages</text>
+<rect x="25" y="52" width="430" height="10" rx="5" fill="#21262d"/>
+<clipPath id="bar"><rect x="25" y="52" width="430" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect class="grow" x="25.0" y="52" width="289.1" height="10" fill="#A97BFF" style="animation-delay:0.20s"/>
+<rect class="grow" x="314.1" y="52" width="54.2" height="10" fill="#3178c6" style="animation-delay:0.32s"/>
+<rect class="grow" x="368.3" y="52" width="38.3" height="10" fill="#f1e05a" style="animation-delay:0.44s"/>
+<rect class="grow" x="406.6" y="52" width="33.7" height="10" fill="#3572A5" style="animation-delay:0.56s"/>
+<rect class="grow" x="440.3" y="52" width="10.9" height="10" fill="#e34c26" style="animation-delay:0.68s"/>
+<rect class="grow" x="451.2" y="52" width="3.8" height="10" fill="#663399" style="animation-delay:0.80s"/>
+</g>
+<g class="fade" style="animation-delay:0.50s"><circle cx="30" cy="88" r="5" fill="#A97BFF"/><text x="42" y="92" font-size="13">Kotlin</text><text x="220" y="92" font-size="13" text-anchor="end" class="muted">67.2%</text></g>
+<g class="fade" style="animation-delay:0.60s"><circle cx="250" cy="88" r="5" fill="#3178c6"/><text x="262" y="92" font-size="13">TypeScript</text><text x="440" y="92" font-size="13" text-anchor="end" class="muted">12.6%</text></g>
+<g class="fade" style="animation-delay:0.70s"><circle cx="30" cy="118" r="5" fill="#f1e05a"/><text x="42" y="122" font-size="13">JavaScript</text><text x="220" y="122" font-size="13" text-anchor="end" class="muted">8.9%</text></g>
+<g class="fade" style="animation-delay:0.80s"><circle cx="250" cy="118" r="5" fill="#3572A5"/><text x="262" y="122" font-size="13">Python</text><text x="440" y="122" font-size="13" text-anchor="end" class="muted">7.8%</text></g>
+<g class="fade" style="animation-delay:0.90s"><circle cx="30" cy="148" r="5" fill="#e34c26"/><text x="42" y="152" font-size="13">HTML</text><text x="220" y="152" font-size="13" text-anchor="end" class="muted">2.5%</text></g>
+<g class="fade" style="animation-delay:1.00s"><circle cx="250" cy="148" r="5" fill="#663399"/><text x="262" y="152" font-size="13">CSS</text><text x="440" y="152" font-size="13" text-anchor="end" class="muted">0.9%</text></g>
+</svg>
